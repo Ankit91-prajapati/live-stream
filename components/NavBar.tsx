@@ -4,7 +4,7 @@ import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation';
 import { navLinks } from '@/constants';
-import { neobrutalism } from '@clerk/themes'
+import { dark, neobrutalism } from '@clerk/themes'
 import { cn } from '@/lib/utils';
 
 
@@ -67,7 +67,7 @@ const NavBar = () => {
                     {/* Mount the UserButton component */}
                     <UserButton
                       appearance={{
-                        baseTheme: neobrutalism,
+                        theme:dark
                       }}
                     />
                 </SignedIn>

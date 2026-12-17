@@ -1,5 +1,5 @@
 import { SignIn } from "@clerk/nextjs"
-import { neobrutalism } from "@clerk/themes"
+import { dark, neobrutalism } from "@clerk/themes"
 import Image from "next/image"
 
 const LoginPage = () => {
@@ -22,7 +22,7 @@ const LoginPage = () => {
             <div className="mt-3">
                 <SignIn
                     appearance={{
-                            baseTheme: neobrutalism
+                            theme:dark
                         }
                     }
                 />

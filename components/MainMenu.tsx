@@ -214,7 +214,7 @@ const MainMenu = () => {
                     <DatePicker
                       preventOpenOnFocus
                       selected={values.dateTime}
-                      onChange={(date) => setValues({ ...values, dateTime: date! })}
+                      onChange={(date: Date | null) => setValues({ ...values, dateTime: date! })}
                       showTimeSelect
                       timeIntervals={15}
                       timeCaption="time"

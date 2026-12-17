@@ -1,7 +1,7 @@
 import StreamProvider from "@/providers/StreamProvider"
 import { SignIn } from "@clerk/nextjs"
 import { currentUser } from "@clerk/nextjs/server"
-import { neobrutalism } from "@clerk/themes"
+import { dark, neobrutalism } from "@clerk/themes"
 import Image from "next/image"
 import React from "react"
 
@@ -33,7 +33,7 @@ const MainLayout = async ({
                     <SignIn
                     routing="hash"
                         appearance={{
-                                baseTheme: neobrutalism
+                               theme:dark
                             }
                         }
                     />
