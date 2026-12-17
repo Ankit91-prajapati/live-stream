@@ -1,5 +1,5 @@
 import { SignIn } from "@clerk/nextjs"
-import { dark, neobrutalism } from "@clerk/themes"
+import { dark } from "@clerk/themes"
 import Image from "next/image"
 
 const LoginPage = () => {
